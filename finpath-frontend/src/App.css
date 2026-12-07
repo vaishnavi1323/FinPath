@@ -1,0 +1,2 @@
+/* Reset only — all component styles use inline styles */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
